@@ -1,4 +1,4 @@
-FROM alpine:3.19
+FROM alpine:3.25
 
 # Install bash and required dependencies
 RUN apk add --no-cache \
